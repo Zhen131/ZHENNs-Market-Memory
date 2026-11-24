@@ -11,6 +11,7 @@ said_in:
   - "2026-11-02 直播"
   - "2026-11-13 直播"
   - "2026-11-16 直播"
+  - "2026-11-22 直播"
 about: ["[[Anthropic]]", "[[Hyperliquid]]", "[[首次公开募股（IPO）]]", "[[AI 中游只买几大云厂，甲骨文以下不碰]]", "[[大模型生意没有网络效应，边际成本也不降]]", "[[稀缺新股在概念最热时上市，先爆炒再杀泡沫]]", "[[OpenAI]]", "[[达里奥·阿莫迪]]", "[[长坡指的是时间，不是市场空间]]", "[[AI 下一段：算力没那么紧，确定性转到大云厂和模型]]"]
 fact_check: consistent
 source_status: sourced
@@ -20,9 +21,11 @@ sources:
   - "Renaissance Capital，2026-11，Anthropic sets terms for $61 billion IPO targeting a $1.2 trillion market cap，https://www.renaissancecapital.com/IPO-Center/News/122657/anthropic-sets-terms-for-61-billion-ipo-targeting-a-1.2-trillion-market-cap"
   - "The Next Web，2026-11，Anthropic's IPO seeks up to $64.4B at a $1.4 trillion valuation，https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation"
   - "FourWeekMBA（仅作参考），2026-11，Anthropic's IPO Day by Day: Pricing 18 Nov, Trading 19 Nov，https://fourweekmba.com/ai-anthropics-ipo-day-by-day-pricing-18-nov-trading-19-nov/"
+  - "Türkiye Today（转路透），2026-11-19，Anthropic shares rise 17% on first day, valuing company at $1.75 trillion，https://www.turkiyetoday.com/business/anthropic-shares-rise-17-on-first-day-valuing-company-at-175-trillion-3232796"
+  - "FourWeekMBA（仅作参考），2026-11-19，Anthropic Closes Day One at $97.17, Up 17% From $83 IPO，https://fourweekmba.com/ai-anthropic-closes-day-one-at-97-17-up-17-from-83-ipo/"
 tags: [type/view, view/judgment, status/active]
 created: 2026-11-07
-updated: 2026-11-16
+updated: 2026-11-24
 ---
 
 > 在现在可能上市就20000亿了啊IPO，他已经提交招股书了
@@ -81,3 +84,4 @@ updated: 2026-11-16
 
 - 2026-11-13 直播（比上面那次晚 11 天）：「这些公司肯定是。充分的price in的」「因因此的话，我也不知道该怎么给估值」「我自己倾向于等上市之后再看一看」。这期问答里有人问：当前 Anthropic 的合约可以入吗？投机拿到上市，赔率怎么样？还有朋友想让他做一个给 Anthropic 估值的案例。他说这一类公司不好估，也不需要算得很细，「一眼定胖瘦」：市场还在密集关注，肯定已经充分定价，捡不到便宜；好捡便宜的时候，是市场没那么关注的时候。然后他讲为什么估不了。估值第一点建立在壁垒上，就是知道你赚的钱大概能赚多少年；可大模型的壁垒他看不明白：2025 年之前最牛的是 [[OpenAI]]，这两年就变成了 Anthropic，「open AI好好的领着先，一下子就被反超了」。Anthropic 的 CEO 他很推崇（见 [[达里奥·阿莫迪]]），很多认知会参考他的看法，但公司的业务还高度多变：眼下找到了写代码这一个场景，到底是 Claude 胜利还是 Codex 胜利还不知道，以后还可能找到新场景，比如他说的那个能操作机器人的模型（转写作“fiber五点二”，听不清）。所以他拿不准，倾向于等上市之后再看。他还提了两个他看不清的外部变量：严格执行不让中国拿到英伟达的先进算力、严格限制蒸馏，对整个 AI 需求和对 Anthropic 会有多大影响。**这次补了两层**：一是除了 11-02 说的“价格贵”，又加了“壁垒看不懂、估不了”这个理由；二是做法从“等市场调整杀出满意的估值”具体成“等上市之后再看”，对上市前用合约去赌上市没有给正面回答。方向一样，都是不追，不算改口；已并进上面“这个判断靠什么、怕什么”一节。估值靠壁垒、业务稳定才估得清这一层道理，见 [[长坡指的是时间，不是市场空间]] 文末 11-13 那一行。〔背景〕他说话前，Anthropic 11 月 10 日提交了修改后的招股书：发行 8.25 亿股 A 类股，预计每股 70 到 78 美元，在纳斯达克上市、代码 ANT；按这个区间算，媒体报道的上市市值约 1.2 万亿到 1.4 万亿美元（Renaissance Capital、The Next Web），比 11-02 他说的 2 万亿低。〔核对〕2025 年之前最牛的是 OpenAI、这两年变成 Anthropic，是他的看法，这次没有拿市场份额数据去核。
 - 2026-11-16 直播（比 11-13 那次晚三天）：「我自己是这个在Claude上面花钱是花的最多的」「其实挺暴利的，推理的推理的毛利率非常高」「等等筹码，等筹码沉淀完了之后再看」「说不定说不定是是有壁垒的」。这期问答里有人问 Anthropic 的 IPO，他说凭自己的能力分析不出来，有几个很重要的问题没想清楚。第一是壁垒：他说自己在 Claude 上花钱最多，能明显感觉 Claude 的文案质量最好，但在别的生产力场景里，「它跟它跟codex这些东西能拉开差距吗？」，他还没想清楚。第二是怎么估：如果它是有壁垒的生意，推理的毛利率非常高，眼下不赚钱只是因为要不停训练，把未来的现金流花掉去赢未来若干年的优势，这样的公司怎么客观估值是个难题（亏损公司怎么估，见 [[亏损公司怎么估：重置成本、流量，全投未来的最难]]）。所以他倾向于等上市资金换手差不多、筹码沉淀完了再看，他说自己对达里奥还是很欣赏、很有兴趣。他还给了一条线索：中文区天天有人骂 Claude，人家想方设法封你，你还想方设法去用，「是不是会反而说明你这个东西的壁垒很强呢？」；他说的是「说不定」，没有下结论，并说这是以后大家可以经常一起探讨的问题。同一场前半段答怎么吃到 AI 红利时，他也把大模型列为下个阶段确定性更好的一头，提到 Anthropic 也快上市了（见 [[AI 下一段：算力没那么紧，确定性转到大云厂和模型]]）。**这次补了三样**（已并进上面“这个判断靠什么、怕什么”一节）：一是他自己做用户的体感；二是“有壁垒就很暴利”这个条件；三是等的条件从“上市之后”具体成“筹码沉淀完”。方向仍是不追，不算改口。〔背景〕他说话前，据报道 Anthropic 计划 11 月 18 日定价、19 日在纳斯达克交易，招股区间每股 70 到 78 美元（FourWeekMBA，仅作参考）。中国用户被 Claude 封的事，见 [[2026 - 美国 - Anthropic Claude Code 中国访问检测争议]]。
+- 2026-11-22 直播（比 11-16 那次晚六天）：「最大的问题就是我，我我不知道它的壁垒」「我会说这是个难题」。这次是答[[智谱]]时顺带说的：中国科技资产重置成本低，是不碰的简单题；美股的 Anthropic、[[SpaceX]] 贵了以后是难题。两家他分开讲：SpaceX 他知道壁垒，Anthropic 最大的问题是他不知道它的壁垒（见 [[先做简单题，难题直接跳过]] 文末 11-22 那一行）。**这次没有新理由**，还是 11-13、11-16 说的壁垒看不清，只是把它归进了难题，方向仍是不追。〔背景〕他说话前，Anthropic 11 月 18 日定价每股 83 美元，19 日在纳斯达克上市，当天最高 115.10 美元，收在 97.17 美元，比发行价高约 17%，按路透的口径收盘市值约 1.75 万亿美元（Türkiye Today 转路透；FourWeekMBA，仅作参考）。

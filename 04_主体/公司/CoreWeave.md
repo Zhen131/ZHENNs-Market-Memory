@@ -18,12 +18,13 @@ sources:
   - "CoreWeave 公告，2026-11-10，CoreWeave Reports Strong Third Quarter 2026 Results，https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
   - "Let's Data Science（新闻汇总，仅作参考），2026-11，CoreWeave Beats Q3 Revenue Estimates, Raises 2026 Guidance, Backlog Hits $132.5B（转述 CNBC），https://letsdatascience.com/news/coreweave-beats-q3-revenue-estimates-raises-2026-guidance-ba-f4170a31"
   - "脑总 2026-11-16 直播（未核实）"
+  - "脑总 2026-11-22 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-30
-updated: 2026-11-16
+updated: 2026-11-24
 ---
 
 # CoreWeave
@@ -39,6 +40,7 @@ CoreWeave 自己不做大模型，也不像[[微软]]、谷歌那样有自家的
 
 ## 脑总怎么提到它
 
+- 2026-11-22：有人问何时应该重新重仓前锋，他说要等新云爆雷，「我我觉得CoreWeave的风险比较大啊」；到他说话时图谱没有查到新云违约的报道（见 [[新云的债务雷还没爆，这波可能爆一两家]] 文末 11-22 那一行）。
 - 2026-11-16：黄仁勋辞任后，他说[[新云]]是半导体这条链上最薄弱的一环，CoreWeave「什么时候爆个雷出来，我就是一个是一个很好的一个观察节点」，爆了才是板块阶段性结束的信号；到他说话时「好像都没有出太大问题啊」（见 [[新云的债务雷还没爆，这波可能爆一两家]] 文末 11-16 那一行）。
 - 2026-05-16：有人问到 CoreWeave，他说自己盘算了一下 CoreWeave，觉得它的商业模式「都还不如。房地产开发公司好」。理由是开发商先收预付款再交房，它却要借钱把机房建起来、再慢慢租出去，没人给全款预付；而且芯片折旧比土地快得多，他拿自己在币圈看到的矿机两三年换一代作比。他认为这类生意只有大厂做才说得通，因为大厂能用自家业务消化算力（见 [[独立 AIDC 比房地产开发商还弱：借钱建、没预付、折旧快]]）。
 - 2026-05-07：他把借大量债务投 AI 的大厂和 CoreWeave 这类公司，比作中国房地产火热年代猛加杠杆的开发商，对面是不加杠杆的苹果（见 [[苹果是 M7 里最防守的，像不加杠杆的李嘉诚]]）。

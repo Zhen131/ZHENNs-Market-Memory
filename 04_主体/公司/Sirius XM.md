@@ -14,6 +14,7 @@ sources:
   - "Stocktwits，2025，Did Warren Buffett Go Bargain Hunting? Berkshire Ups Sirius XM Stake To 37%（据搜索摘要），https://stocktwits.com/news-articles/markets/equity/did-warren-buffett-go-bargain-hunting-berkshire-ups-sirius-xm-stake-to-37-percent/chrL1pWRdcp"
   - "脑总 2026-04-19 直播（未核实）"
   - "脑总 2026-04-22 直播（未核实）"
+  - "脑总 2026-11-22 直播（未核实）"
   - "RCR Wireless，2005-07-18，XM Satellite Radio spends $200M on 2.3 GHz licenses，https://rcrwireless.com/20050718/archived-articles/xm-satellite-radio-spends-200m-on-2-3-ghz-licenses"
   - "Inside Radio，2026-05-04，SiriusXM Sits On Spectrum Goldmine, But Cashing In Will Likely Take Years，https://www.insideradio.com/free/siriusxm-sits-on-spectrum-goldmine-but-cashing-in-will-likely-take-years/article_8cea1a84-8079-4fe1-be13-69078ac63049.html"
   - "The Motley Fool，2026-05-08，Why Sirius XM Holdings Rallied in April，https://www.fool.com/investing/2026/05/08/why-sirius-xm-holdings-rallied-in-april/"
@@ -24,7 +25,7 @@ tags:
   - entity/company
   - status/draft
 created: 2026-10-29
-updated: 2026-11-01
+updated: 2026-11-24
 ---
 
 # Sirius XM
@@ -44,6 +45,8 @@ Sirius XM 经营美国的卫星广播：新车出厂时装好接收设备，车�
 2026-04-19 有朋友问伯克希尔持有的 Sirius XM 怎么看。他说这更像是伯克希尔某位合伙人主导的持仓，不太像巴菲特本人的决定；这是一个典型的烟蒂股：用户在慢慢凋零，但萎缩已经稳定，估值很便宜，订阅制能赚到真金白银。和[[英特尔]]不同，它没有反转后继续成长的故事，「它就是一个烟蒂，捡起来抽一口」。据他说它市净率约 0.7 倍，之前底部约 20 美元、当时 25 美元，2 倍市净率是能想象的最高价位，订阅用户大约 3000 多万（都未核实）。见 [[Sirius XM 是个烟蒂，捡起来抽一口]]；烟蒂股的一般方法见 [[烟蒂股投资]]。
 
 三天后的 2026-04-22，他专门讲烟蒂股，开头就回到这只股票，自己改了口：当时觉得这是个烟蒂股，「但是好，我后面仔细看了一下啊，我觉得它不只是一个烟蒂股」，原因是「当时没发现它下面有个隐蔽资产」，也就是 2.3GHz 的频谱。他把频谱比作一条车道，你占了，它就是你的资产；有朋友说这段频谱可能只能给车载卫星电台用，他说自己查过，监管规定的用途碰到新场景可以协商，而且它刚好能连手机。据他说，按当前的收购案例，这块频谱可能值大几十亿美元，市场之前完全没给它定价；亚马逊收购 Globalstar 大概 110 几亿美元，SpaceX 收购 EchoStar 170 几亿美元，都是为了频谱（未核实；两笔交易的价钱和上面的报道对得上，不过 SpaceX 买的是 EchoStar 的频谱牌照，不是整家公司）。他的结论是它下有保底、上面「说不定有弹性」，见 [[Sirius XM 不只是烟蒂，频谱是隐蔽资产]]。同一期他还说，伯克希尔买它大概花了 20 几亿美元，占总市值四分之一到接近三分之一（据他说，未核实），放在伯克希尔的盘子里太小，正好说明小资金有灵活性。
+
+2026-08-13 他说已经卖掉这只股票（见 [[他卖掉了 Sirius XM：烟蒂吸完了，频谱彩票这一阶段也刮了]]）。到 2026-11-22 直播复盘看[[市净率]]的思路时，他又拿它当破净老登资产的典型：车载卫星电台已经很老，躺平等着被收购就行，只要没大问题，慢慢还有希望回到一倍市净率，折价越深修回去赚得越多（据他说；见 [[烟蒂的核心是容错，消灭破净就是超额收益]]）。
 
 ## 各方怎么看它
 
