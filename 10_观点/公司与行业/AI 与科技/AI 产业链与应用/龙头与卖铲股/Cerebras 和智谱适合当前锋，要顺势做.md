@@ -9,7 +9,8 @@ speaker: "[[脑总]]"
 said_on: 2026-07-10
 said_in:
   - "2026-07-10 AI未来机会推演"
-about: ["[[Cerebras]]", "[[智谱]]", "[[OpenAI]]", "[[Anthropic]]", "[[前锋中场后卫阵型]]", "[[前锋股要买强势热门股，灵活进出]]", "[[中国科技新股像币圈 VC 盘，低流通高市值]]", "[[A 股像 2021 年，4000 点上下震荡，美股大跌才会爆]]", "[[英伟达盼大模型混战，模型厂一强就想绕开它]]"]
+  - "2026-11-26 直播"
+about: ["[[Cerebras]]", "[[智谱]]", "[[OpenAI]]", "[[Anthropic]]", "[[前锋中场后卫阵型]]", "[[前锋股要买强势热门股，灵活进出]]", "[[中国科技新股像币圈 VC 盘，低流通高市值]]", "[[A 股像 2021 年，4000 点上下震荡，美股大跌才会爆]]", "[[英伟达盼大模型混战，模型厂一强就想绕开它]]", "[[不看好 Cerebras：CEO 不是总工程师]]"]
 fact_check: consistent
 source_status: sourced
 sources:
@@ -19,7 +20,7 @@ sources:
   - "Pandaily，2025-12-30，Zhipu AI Launches Hong Kong IPO With HK$3 Billion in Cornerstone Commitments，https://pandaily.com/zhipu-ai-launches-hong-kong-ipo-with-hk-3-billion-in-cornerstone-commitments-poised-to-be-2026-s-largest-opening-ipo"
 tags: [type/view, view/judgment, status/active]
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-27
 ---
 
 > 适合适合。这两个这两个都是嗯，蛮前锋的股票。
@@ -80,3 +81,7 @@ updated: 2026-11-01
 - 「token生成数据」具体指哪一份数据，没有查到。
 
 **一句话记住**：前锋股不问贵不贵，问的是催化剂强不强、走势顺不顺；Cerebras 和智谱催化剂都在，但一个筹码没洗完、一个跟着美国走，所以都要顺势做、破位就走。
+
+## 后来又讲过
+
+- 2026-11-26 直播（比主体那次晚四个半月）：「我自己的看法是我不看好这个公司」。那次有人问 Cerebras 这类新公司会不会影响英伟达的重置成本，他说自己之前研究过这家公司，不看好公司本身：CEO 是政治学学士加 MBA，不是能判断技术方向的总工程师；团队上一次创业 SeaMicro 卖给 AMD 后被停掉，像短期热门项目套现；也不认为它会影响英伟达的重置成本。**这次条件不同**：07-10 问的是能不能按走势当前锋仓位做，这次是研究了管理层和履历后对公司本身的长期判断，所以不算改口，见 [[不看好 Cerebras：CEO 不是总工程师]]。

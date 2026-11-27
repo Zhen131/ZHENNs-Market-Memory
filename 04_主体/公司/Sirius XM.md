@@ -15,6 +15,9 @@ sources:
   - "脑总 2026-04-19 直播（未核实）"
   - "脑总 2026-04-22 直播（未核实）"
   - "脑总 2026-11-22 直播（未核实）"
+  - "脑总 2026-11-26 直播（未核实）"
+  - "StockScan（数据网站，仅作参考，据搜索摘要），2026-11-27 查，SIRI Price History（52 周最低 19.77 美元，2026-01-29），https://stockscan.io/stocks/SIRI/price-history"
+  - "Stock Analysis（数据网站，仅作参考），2026-11-27 查，SiriusXM (SIRI) Stock Price History（11 月 25 日收盘价），https://stockanalysis.com/stocks/siri/history/"
   - "RCR Wireless，2005-07-18，XM Satellite Radio spends $200M on 2.3 GHz licenses，https://rcrwireless.com/20050718/archived-articles/xm-satellite-radio-spends-200m-on-2-3-ghz-licenses"
   - "Inside Radio，2026-05-04，SiriusXM Sits On Spectrum Goldmine, But Cashing In Will Likely Take Years，https://www.insideradio.com/free/siriusxm-sits-on-spectrum-goldmine-but-cashing-in-will-likely-take-years/article_8cea1a84-8079-4fe1-be13-69078ac63049.html"
   - "The Motley Fool，2026-05-08，Why Sirius XM Holdings Rallied in April，https://www.fool.com/investing/2026/05/08/why-sirius-xm-holdings-rallied-in-april/"
@@ -25,7 +28,7 @@ tags:
   - entity/company
   - status/draft
 created: 2026-10-29
-updated: 2026-11-24
+updated: 2026-11-27
 ---
 
 # Sirius XM
@@ -46,7 +49,7 @@ Sirius XM 经营美国的卫星广播：新车出厂时装好接收设备，车�
 
 三天后的 2026-04-22，他专门讲烟蒂股，开头就回到这只股票，自己改了口：当时觉得这是个烟蒂股，「但是好，我后面仔细看了一下啊，我觉得它不只是一个烟蒂股」，原因是「当时没发现它下面有个隐蔽资产」，也就是 2.3GHz 的频谱。他把频谱比作一条车道，你占了，它就是你的资产；有朋友说这段频谱可能只能给车载卫星电台用，他说自己查过，监管规定的用途碰到新场景可以协商，而且它刚好能连手机。据他说，按当前的收购案例，这块频谱可能值大几十亿美元，市场之前完全没给它定价；亚马逊收购 Globalstar 大概 110 几亿美元，SpaceX 收购 EchoStar 170 几亿美元，都是为了频谱（未核实；两笔交易的价钱和上面的报道对得上，不过 SpaceX 买的是 EchoStar 的频谱牌照，不是整家公司）。他的结论是它下有保底、上面「说不定有弹性」，见 [[Sirius XM 不只是烟蒂，频谱是隐蔽资产]]。同一期他还说，伯克希尔买它大概花了 20 几亿美元，占总市值四分之一到接近三分之一（据他说，未核实），放在伯克希尔的盘子里太小，正好说明小资金有灵活性。
 
-2026-08-13 他说已经卖掉这只股票（见 [[他卖掉了 Sirius XM：烟蒂吸完了，频谱彩票这一阶段也刮了]]）。到 2026-11-22 直播复盘看[[市净率]]的思路时，他又拿它当破净老登资产的典型：车载卫星电台已经很老，躺平等着被收购就行，只要没大问题，慢慢还有希望回到一倍市净率，折价越深修回去赚得越多（据他说；见 [[烟蒂的核心是容错，消灭破净就是超额收益]]）。
+2026-08-13 他说已经卖掉这只股票（见 [[他卖掉了 Sirius XM：烟蒂吸完了，频谱彩票这一阶段也刮了]]）。到 2026-11-22 直播复盘看[[市净率]]的思路时，他又拿它当破净老登资产的典型：车载卫星电台已经很老，躺平等着被收购就行，只要没大问题，慢慢还有希望回到一倍市净率，折价越深修回去赚得越多（据他说；见 [[烟蒂的核心是容错，消灭破净就是超额收益]]）。四天后的 2026-11-26，有人问闲钱能不能配点烟蒂股，他拿它当烟蒂已经涨过的例子：据他说它「从20都已经涨到30了，30多了」，所以现在不必再买烟蒂，闲钱放短债等机会（[[闲钱放短债 ETF、货币基金或逆回购就够|他的说法]]）。据数据网站，它过去一年最低收盘约 19.77 美元（2026-01-29），11 月 25 日收 32.51 美元（StockScan、Stock Analysis，仅作参考）。
 
 ## 各方怎么看它
 

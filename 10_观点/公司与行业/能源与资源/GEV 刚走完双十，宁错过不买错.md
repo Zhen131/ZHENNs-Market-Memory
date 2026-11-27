@@ -9,18 +9,21 @@ speaker: "[[脑总]]"
 said_on: 2026-11-09
 said_in:
   - "2026-11-09 直播"
-about: ["[[GE Vernova]]", "[[A 股双十原则：涨十倍、十倍市净率就是泡沫]]", "[[卖一台就完的设备商，估值不该高于运营商]]", "[[下一阶段强电强于弱电，关键材料比零件更会涨]]", "[[可贸易品都要面对中国产能冲击]]", "[[东方电气]]", "[[中国]]"]
+  - "2026-11-26 直播"
+about: ["[[GE Vernova]]", "[[A 股双十原则：涨十倍、十倍市净率就是泡沫]]", "[[卖一台就完的设备商，估值不该高于运营商]]", "[[下一阶段强电强于弱电，关键材料比零件更会涨]]", "[[可贸易品都要面对中国产能冲击]]", "[[东方电气]]", "[[中国]]", "[[三菱重工涨在燃气轮机，同行都腰斩，它不突出]]"]
 fact_check: mixed
 source_status: sourced
 sources:
   - "脑总 2026-11-09 直播（未核实）"
+  - "脑总 2026-11-26 直播（未核实）"
+  - "Stock Analysis（数据网站，仅作参考），2026-11-27 查，GE Vernova (GEV) 52 周区间与 Stock Price History（11 月 25 日盘中最低价），https://stockanalysis.com/stocks/gev/history/"
   - "GE Vernova，2024-04-02，GE Vernova completes spin-off and begins trading on the New York Stock Exchange，https://gevernova.com/news/press-releases/ge-vernova-completes-spin-off-begins-trading-new-york-stock-exchange"
   - "Digrin（数据网站，仅作参考），2026-11-13 查，GE Vernova (GEV) Price History（月度价格），https://www.digrin.com/stocks/detail/GEV/price"
   - "Stock Analysis（数据网站，仅作参考），2026-11-13 查，GE Vernova (GEV) Stock Price History（9 月 3 日至 11 月 6 日收盘价），https://stockanalysis.com/stocks/gev/history/"
   - "Stock Analysis（数据网站，仅作参考），2026-11-13 查，GE Vernova (GEV) Statistics（11 月 12 日的市净率），https://stockanalysis.com/stocks/gev/statistics/"
 tags: [type/view, view/judgment, status/active]
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-27
 ---
 
 > 那这这一轮AI已经给它干完十倍了啊，这种已经已经刚刚走完双十原则的。
@@ -71,3 +74,7 @@ updated: 2026-11-13
 〔核对〕「十倍的涨幅」：按数据网站的月度价格，从 2024 年 3 月约 137 美元算到 2026 年 6 月约 1175 美元，约 8.6 倍；从 4 月约 154 美元算，约 7.6 倍（Digrin，仅作参考）。没到整整十倍，但在同一个量级；日内最低价和最高价这次没有查。「十倍的市净率」：数据网站显示 11 月 12 日市净率约 19 倍（Stock Analysis，仅作参考），过了十倍；那是他说话三天后的数字，他说话当天的没有查。中国能造燃气轮机、可能内卷，图谱没有查中国厂商的产能和出口。
 
 **一句话记住**：一只制造业股票刚走完双十、又刚开始往下跌，好处再多也先别接；关税保护这种利好，要等它便宜了才算数。
+
+## 后来又讲过
+
+- 2026-11-26 直播（比上面那次晚两周半）：「十倍股了。双十原则对吧？双十原则股。然后GEV也从1200跌到了。最低跌到了671，也接近腰斩」。这次不是有人问 GEV，是答三菱重工跌了一半那题时拿它当同行：GEV、东方电气、卡特彼勒的涨幅都和燃气轮机有关，现在都腰斩或接近腰斩，所以三菱重工跌一半不突出，见 [[三菱重工涨在燃气轮机，同行都腰斩，它不突出]]。**这次补的是最新跌幅**：据他说从 1200 最低跌到 671（未核实）。〔核对〕数据网站上 GEV 52 周最高 1195.94 美元，11 月 25 日盘中最低 671.79 美元、收 715.00 美元，比最高价低约 43.8%（Stock Analysis，仅作参考），和他念的对得上。

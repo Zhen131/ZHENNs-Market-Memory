@@ -16,12 +16,13 @@ sources:
   - "Money Digest（仅作参考），Why You Were Right For Not Buying Zillow Stock In 2021，https://www.moneydigest.com/2303496/why-right-not-buying-zillow-stock-2021/"
   - "Wikipedia（仅作参考），Zillow，https://en.wikipedia.org/wiki/Zillow"
   - "脑总 2026-11-16 直播（未核实）"
+  - "脑总 2026-11-26 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-11-27
 ---
 
 # Zillow
@@ -45,6 +46,8 @@ Zillow 是美国人买房、租房前最常打开的看房网站和手机应用�
 - 他后面又补了一句：看房软件 Zillow 很好地反映了房地产周期的位置，现在是相对周期底部，下一轮周期怎么来不知道，有没有可能再来一次放宽房贷、让居民加杠杆，现在还没法预料。
 
 图谱按上面的资料只核到 2021 年 2 月那个高点。Zillow 2011 年才上市，2007 年次贷危机以前它还没有股价，他说的 2007 年那个顶指的应该是整个房地产周期，不是 Zillow 的股价，这是图谱的推论；2014 年的高点本次没有查。
+
+2026-11-26 他又拿 Zillow 说楼市在周期底部：据他说七年一个周期，下次顶部可能在 2028 年（未核实）；这次是把它当成美股里仍有周期底部板块可选、不必换主战场的例子，见 [[莱纳股价先于楼市见底，破净后可以慢慢建仓]] 文末 11-26 那一行。
 
 ## 各方怎么看它
 

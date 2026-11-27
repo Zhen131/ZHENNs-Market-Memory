@@ -15,18 +15,21 @@ sources:
   - "Technobezz，2026-05（页面未注明具体日期），AMD Shares Surge 16 Percent After Q1 Revenue Hits $10.25 Billion on AI Demand，https://www.technobezz.com/news/amd-shares-surge-16-percent-after-q1-revenue-hits-1025-billion-on-ai-demand"
   - "SiliconANGLE，2025-12-08，Trump agrees to let Nvidia sell more powerful H200 GPUs to Chinese companies，https://siliconangle.com/?p=724403"
   - "The Next Platform，2026-09-29，AMD Buys World Labs For $8.2 Billion To Get AI Model Cred，https://www.nextplatform.com/ai/2026/09/29/amd-buys-world-labs-for-82-billion-to-get-ai-model-cred/5299801"
+  - "AMD，2012-02-29，AMD to Acquire SeaMicro: Accelerates Disruptive Server Strategy，https://ir.amd.com/news-events/press-releases/detail/252/amd-to-acquire-seamicro-accelerates-disruptive-server-strategy"
+  - "AnandTech，2015-04-16，AMD Exits Dense Microserver Business, Ends SeaMicro Brand，https://www.anandtech.com/show/9170"
   - "Trefis，2026-11-07，Why Did AMD Stock Jump?（2026 年三季度数据中心收入），https://www.trefis.com/stock/amd/articles/623723/why-did-amd-stock-jump-2/2026-11-07"
   - "脑总 2026-03-19 手机的AIOS终端价值、逆向思维看宏观、财务指标分析企业质地（未核实）"
   - "脑总 2026-05-07 直播（未核实）"
   - "脑总 2026-07-02 Circle为什么还是币圈周期股、投资与投机的差异、AI里长周期暴露的商业模式（未核实）"
   - "脑总 2026-11-13 直播（未核实）"
   - "脑总 2026-11-16 直播（未核实）"
+  - "脑总 2026-11-26 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-31
-updated: 2026-11-16
+updated: 2026-11-27
 ---
 
 # AMD
@@ -38,6 +41,7 @@ AMD 设计芯片，自己不造，交给[[台积电]]这类代工厂生产。它
 ## 关键事实
 
 - 1969 年由杰里·桑德斯等几位仙童半导体的前同事创办；苏姿丰 2014 年起任 CEO（ITPro）。
+- 2012 年 2 月 29 日宣布以约 3.34 亿美元收购做低功耗微服务器的 SeaMicro，想借它进数据中心服务器；2015 年 4 月 16 日宣布退出这块高密度服务器业务、停用 SeaMicro 品牌，把钱集中到服务器处理器研发上（AMD 公告；AnandTech）。SeaMicro 的创办团队后来创办了 [[Cerebras]]。
 - 2025 年 10 月 6 日，AMD 和 OpenAI 宣布合作：OpenAI 分几代部署共 6 吉瓦的 AMD Instinct GPU，第一批 1 吉瓦的 MI450 计划 2026 年下半年开始部署；AMD 给 OpenAI 最多可认购 1.6 亿股 AMD 普通股的认股权证，按部署进度分批生效（AMD 公告）。
 - 2025 年 12 月 8 日特朗普宣布允许英伟达向审批过的中国客户卖 H200 时，也说 AMD、英特尔等公司可以向部分中国客户卖类似的芯片（SiliconANGLE）。
 - 2026 年第一季度营收 102.5 亿美元，财报公布后股价大涨约 16%（Technobezz）。
@@ -47,6 +51,7 @@ AMD 设计芯片，自己不造，交给[[台积电]]这类代工厂生产。它
 
 ## 脑总怎么提到它
 
+- 2026-11-26：讲 Cerebras 时他提到 AMD 买下 SeaMicro、后来把项目停掉，拿这段履历说 Cerebras 团队上一次创业像短期热门项目套现，见 [[不看好 Cerebras：CEO 不是总工程师]]。他没有评价 AMD 本身。
 - 2026-11-16（黄仁勋辞任后第一场直播）：他说「一定是一定时期，对于AMD是有利好啊」，理由换成了人：英伟达的技术骨干早已财富自由，是为黄仁勋才留下，他走了，别家开出更好的条件就可能被挖走。手上的 AMD 他说「还会再继续再看」，等半导体的悲观相对一致再进。见 [[英伟达逆风利好 AMD 份额，他拿不准 AMD 股价]] 文末 11-16 那一行。
 - 2026-11-13（黄仁勋辞任公告之前那场直播）：他说黄仁勋这场风波「可能会利好AMD」，AMD 的份额也许会大一点点，中国那块算力退潮对它影响也小；但他「拿不准」AMD 的股价，因为他觉得黄仁勋比苏姿丰厉害得多，AMD 最近的连续上涨也已经在体现这个预期。见 [[英伟达逆风利好 AMD 份额，他拿不准 AMD 股价]]。
 - 2026-07-02：有人问 AMD 算不算投机，他说「当前这些跟算力相关的芯片，现在已经是高比较高度的投机性了」，接着解释各家大厂都在想办法越过英伟达的 CUDA，英伟达则希望大模型越多越乱越好，见 [[英伟达盼大模型混战，模型厂一强就想绕开它]]。他没有单独评价 AMD 这家公司。

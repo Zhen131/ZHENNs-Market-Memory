@@ -16,12 +16,14 @@ sources:
   - "Axios，2025-09-25，Nvidia's $100B OpenAI investment fuels AI bubble fears，https://www.axios.com/2025/09/25/nvidia-openai-investment-ai"
   - "OpenAI，2025-10-13，OpenAI and Broadcom announce strategic collaboration to deploy 10 gigawatts of OpenAI-designed AI accelerators，https://openai.com/index/openai-and-broadcom-announce-strategic-collaboration/"
   - "脑总 2026-05-16 直播（未核实）"
+  - "The Register，2025-11-06，OpenAI's Altman and Friar walk back remarks about federal loan guarantees，https://www.theregister.com/2025/11/06/openai_cfo_walks_back_remarks/"
+  - "脑总 2026-11-26 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-30
-updated: 2026-11-01
+updated: 2026-11-27
 ---
 
 # OpenAI
@@ -41,6 +43,7 @@ OpenAI 是做大模型的美国公司，2022 年底推出的聊天机器人 Chat
 
 - 2026-05-16：他把 AI 基建比作中国的城市化，说「大模型在这里面是一个偏中间层的」，像早年国企性质的开发商，最后贴近终端、把 Token 卖出去的可能是专业的 IT 服务商（见 [[AI 最大的预期差在卖 Token 的开发商那一层]]、[[中国城市化基建与 AI 基建]]）。他还说模型谈不上垄断：「今年还在年初的时候，大家还说openAI是最领先的现在。对吧，最牛逼的已经是cloud啊，无论是写代码还是这个生产文本做文本。都比openAI要强一些啊，这这仅仅五个月时间，仅仅五个月时间」，王座就易主了（cloud 即 Claude，易主两字转写记成了「一组」）（见 [[大模型生意没有网络效应，边际成本也不降]]）。聊天框不是终局、真正的机会在交互入口，也是这期讲的（见 [[AI 的大机会在垄断交互入口，聊天框不是终局]]）。
 - 更早的几期里，他说大模型生意没有网络效应、OpenAI 上市要谨慎，把 ChatGPT 出现的 2022 年比作互联网的 1995 年，也把 AI 公司比作靠贷款买房的居民，见反向关系视图里列出的观点卡。
+- 2026-11-26：有人说这一波的大雷是 OpenAI 和 [[CoreWeave]]。他倾向于认为前沿模型公司不会爆雷：如果 AI 的威力真那么大，债务出了问题政府会接过去，做成政府和大企业专用的保密项目，见 [[前沿模型公司出事，政府会接管成保密项目]]。〔背景〕2025 年 11 月，OpenAI 财务总监谈到政府为芯片投资担保后当天改口，Altman 也说 OpenAI 不要政府为它的数据中心担保（The Register，2025-11-06）。
 
 ## 在历史里出现过的地方
 

@@ -14,12 +14,13 @@ sources:
   - "Business Wire，2025-01-09，Block Announces Ticker Symbol Change to XYZ; To Report Fourth Quarter Results，https://businesswire.com/news/home/20250109826641/en/Block-Announces-Ticker-Symbol-Change-to-XYZ-To-Report-Fourth-Quarter-Results"
   - "Barchart（Zacks），2025-07，Block Surges on S&P 500 Inclusion，https://www.barchart.com/story/news/33527876/block-surges-on-sp-500-inclusion-etfs-in-focus"
   - "脑总 2026-04-26 直播（未核实）"
+  - "脑总 2026-11-26 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-29
-updated: 2026-11-01
+updated: 2026-11-27
 ---
 
 # Block
@@ -35,6 +36,8 @@ Block 原名 Square，最早靠一个插在手机上的小刷卡器出名，让�
 ## 脑总怎么提到它
 
 2026-04-26 有人问 Block 和 [[Fiserv]] 是不是一样的业务，他说「两者的商业模式，商业模式相差很大」：Fiserv 是 B2B，像金融业的 AWS；Block 有很大一块是 Cash App，类似 [[PayPal]]，被 Apple Pay、Google Pay 冲击，始终是在 [[Visa]]、[[万事达]]网络上做薄薄一层。据他说 Block 从高点 290 跌到 60 左右，已经止跌（未核实）。他说要观察的是两家向加密支付靠拢的进展，如果做成，有可能绕过 Visa、万事达形成新的网络。见 [[Fiserv 是金融业的 AWS，比 Block 安全]]；更早他讲支付网络时也把 Block 列为卡组织的“分销商”，见 [[支付网络靠双边效应，互联网只能当它的分销商]]。
+
+2026-11-26 直播里有人问餐馆收银系统 [[Toast]]，他把 Square 和 [[Fiserv]] 的 Clover 列为 Toast 的同行，说要看 Toast 能不能比它们明显多帮门店赚钱（见 [[Toast 看不懂：要看能否比同行多帮门店赚钱]]）。
 
 ## 各方怎么看它
 
