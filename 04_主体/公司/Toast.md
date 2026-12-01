@@ -17,12 +17,13 @@ sources:
   - "Toast 官网，2026-11-27 查，Bundles（Starter Kit starting at $0 upfront），https://pos.toasttab.com/shop/bundles"
   - "NerdWallet，2026-11-27 查，Toast POS Review 2026: Pricing and Features，https://www.nerdwallet.com/business/software/reviews/toast-pos"
   - "脑总 2026-11-26 直播（未核实）"
+  - "脑总 2026-11-29 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Toast
@@ -41,6 +42,8 @@ Toast 是总部在美国波士顿的餐馆软件公司，2011 年开始做，202
 ## 脑总怎么提到它
 
 2026-11-26 直播里有人问 Toast 的潜力。他说自己不做餐饮，感受不出它比 Clover、Square 能多给门店带来多少钱；如果它明显更好，20% 的渗透率还有好几倍空间，如果不是，以现在的估值只能慢慢消化估值。他还说它的商业模式带点杠杆：先把设备给门店、靠后面的流水收回，据他说约 15 个月回本（未核实），等于赌门店能活过 15 个月，放在中国就不成立。见 [[Toast 看不懂：要看能否比同行多帮门店赚钱|他的说法]]。
+
+2026-11-29 直播里，一位面试过 Toast 的观众说，餐馆老板买它常是因为觉得自己被看到、被理解了，不太在意产品带来的结果；脑总据此说它主要靠销售、没啥差异化，当前估值比较贵，增长一停会被美股狠狠杀估值（同一张卡文末 11-29 那一行）。
 
 ## 各方怎么看它
 
