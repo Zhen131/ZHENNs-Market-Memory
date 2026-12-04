@@ -16,12 +16,13 @@ sources:
   - "Industrial Info Resources（据搜索摘要），2026-01，Constellation Energy Completes Calpine Acquisition，https://www.industrialinfo.com/news/article/constellation-energy-completes-calpine-acquisition--351594"
   - "Tickerleague（数据网站，仅作参考），2026-06-05，Constellation Energy P/B ratio，https://tickerleague.com/companies/CEG/financials/pb-ratio"
   - "脑总 2026-06-03 从巴菲特投资中石油看AI周期与估值（未核实）"
+  - "脑总 2026-12-03 直播（未核实）"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-12-04
 ---
 
 # Constellation Energy
@@ -40,6 +41,7 @@ Constellation Energy 是美国的发电公司，美国最大的核电运营商�
 ## 脑总怎么提到它
 
 - 2026-06-03：有人问怎么研究核能公司。他说核电产业链里运营电站的拿大头，当场搜出这家公司，念了介绍「美国最大的无碳能源生产商啊」（转写作「CG吧」）。他说大公司股价稳一些，「但是估值不便宜」：发电站大部分时间给 1 到 2 倍市净率正常，据他说它这轮启动前八十几块、每股净资产 33 块，2022 年开始涨时是一点几倍，「现在已经涨到二点八八，不算便宜了」（都未核实）。见 [[核电价值大头在电站运营，1 到 2 倍 PB 合理]]。
+- 2026-12-03：有人问 CEG 和 VRT 要不要加仓。他这次把它当 AI 产业链里的非芯片成长股，用 PEG 来估，说按分析师一致预期算 PEG 在 1 左右（据他说，未核实），不便宜，倾向等明年年报出来再看，见 [[CEG、VRT 的 PEG 约为 1，等明年再看]]。
 
 ## 各方怎么看它
 

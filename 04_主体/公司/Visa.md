@@ -14,13 +14,16 @@ sources:
   - "脑总 2026-10-18 直播（未核实）"
   - "脑总 2026-10-22 直播（未核实）"
   - "脑总 2026-11-26 直播（未核实）"
+  - "脑总 2026-12-03 直播（未核实）"
+  - "Stock Analysis（数据网站，仅作参考），2026-12-04 查，Visa Inc. (V) Stock Price History（12 月 2 日收盘价），https://stockanalysis.com/stocks/v/history/"
+  - "Stock Analysis（数据网站，仅作参考），2026-12-04 查，Visa Inc. (V) Statistics（过去一年每股收益、预测市盈率），https://stockanalysis.com/stocks/v/statistics/"
   - "The Motley Fool（文字实录），2025-10-28，Visa (V) Q4 2025 Earnings Call Transcript，https://www.fool.com/earnings/call-transcripts/2025/10/28/visa-v-q4-2025-earnings-call-transcript"
 tags:
   - type/entity
   - entity/company
   - status/draft
 created: 2026-10-26
-updated: 2026-11-27
+updated: 2026-12-04
 ---
 
 # Visa
@@ -35,6 +38,7 @@ Visa 经营一张支付网络：持卡人刷卡消费，钱经过它的网络在
 - 他把 Visa 算作中场：增速 10% 以上、估值还算合理的白马股（见 [[前锋中场后卫阵型]]）。
 - 他把 Visa 列为一种收费站：只要刷卡消费，就给它交钱（见 [[收费站式商业模式]]）。
 - 2026-11-26 讲餐馆收银系统 [[Toast]] 时，他先说 Visa，又改口说整个信用卡行业拉一个新客户约 3 年才收回获客成本，但信用卡一开往往用很久（据他说，未核实；这段只有字幕版录全，见 [[Toast 看不懂：要看能否比同行多帮门店赚钱]]）。
+- 2026-12-03 他拿 Visa 举例讲一条小经验：壁垒高、每年稳定增长一成左右的公司，常态估值约 30 倍市盈率。据他说，他第一次讲 Visa 时只有 20 倍出头，加息到 5% 的环境下仍涨到了 30 倍（未核实；[[壁垒高、稳定增长一成的公司，常态约 30 倍市盈率|他的说法]]）。按数据网站，12 月 2 日 Visa 收盘 433.11 美元，过去一年市盈率约 35 倍、预测市盈率约 29 倍（Stock Analysis，仅作参考）。
 
 ## 各方怎么看它
 
